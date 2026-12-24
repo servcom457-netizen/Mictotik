@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Masseillan</string>
+    <string name="app_full_title">MASSEILLAN HOTSPOT MANAGER</string>
+    <string name="app_subtitle">Gestion MikroTik Wi-Fi Hotspot • Haïti</string>
+    <string name="cd_brand_logo">Logo Masseillan Hotspot Manager</string>
+    <string name="cd_network_banner">Bannière topologie réseau MikroTik</string>
+    <string name="cd_qr_ticket">QR Code de connexion Wi-Fi Hotspot</string>
+</resources>

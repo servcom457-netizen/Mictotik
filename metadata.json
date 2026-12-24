@@ -1,0 +1,6 @@
+{
+  "name": "Masseillan",
+  "description": "MASSEILLAN HOTSPOT MANAGER — Logiciel professionnel de gestion de réseaux Wi-Fi MikroTik Hotspot adapté au marché haïtien.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
